@@ -1,0 +1,20 @@
+{% extends 'schoolapp/base.html' %}
+
+{% block content %}
+
+<h2 class="animate__animated animate__fadeInDown">Courses</h2>
+
+<div class="row g-4 mt-3">
+
+{% for i in data %}
+    <div class="col-md-4">
+        <div class="glass text-center animate__animated animate__zoomIn">
+            <i class="bi bi-journal-bookmark fs-1"></i>
+            <h4>{{ i.name }}</h4>
+        </div>
+    </div>
+{% endfor %}
+
+</div>
+
+{% endblock %}

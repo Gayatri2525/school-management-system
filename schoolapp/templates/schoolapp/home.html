@@ -1,0 +1,38 @@
+{% extends 'schoolapp/base.html' %}
+
+{% block content %}
+
+<h2 class="animate__animated animate__fadeInDown">Dashboard</h2>
+
+<div class="row g-4 mt-3">
+
+    <div class="col-md-4">
+        <div class="glass text-center animate__animated animate__zoomIn">
+            <i class="bi bi-people fs-1"></i>
+            <h3>Students</h3>
+            <p>Manage student data</p>
+            <a href="/students/" class="btn btn-info">View</a>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="glass text-center animate__animated animate__zoomIn">
+            <i class="bi bi-person-badge fs-1"></i>
+            <h3>Teachers</h3>
+            <p>Manage teachers</p>
+            <a href="/teachers/" class="btn btn-success">View</a>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="glass text-center animate__animated animate__zoomIn">
+            <i class="bi bi-book fs-1"></i>
+            <h3>Courses</h3>
+            <p>Manage courses</p>
+            <a href="/courses/" class="btn btn-warning">View</a>
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}
